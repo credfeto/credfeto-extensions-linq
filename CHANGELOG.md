@@ -122,7 +122,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 - Dependencies - Updated SonarAnalyzer.CSharp to 10.33.0.1635
 - Dependencies - Updated FunFair.Test.Source.Generator to 6.4.0.2617
 - Dependencies - Updated FunFair.Test to 6.4.0.2617
-- Switched test projects from xunit.v3.mtp-v2 to xunit.v3.aot.mtp-v2 to match FunFair.Test.Common's AOT xunit dependency chain, resolving a duplicate-type build failure
+- Switched test projects from xunit.v3.mtp-v2 to xunit.v3.aot.mtp-v2, fixing a duplicate-type build
 
 ## [1.0.160] - 2026-08-22
 ### Changed
@@ -145,7 +145,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 ## [1.0.158] - 2026-07-15
 ### Fixed
 - ForEach ReadOnlySpan overload is now callable as an extension method
-- Public extension methods now throw ArgumentNullException with the correct parameter name instead of a NullReferenceException when called with null arguments
+- Public extension methods throw ArgumentNullException instead of NullReferenceException on null args
 ### Changed
 - Dependencies - Updated FunFair.CodeAnalysis to 7.2.7.2152
 - Dependencies - Updated Meziantou.Analyzer to 3.0.122
