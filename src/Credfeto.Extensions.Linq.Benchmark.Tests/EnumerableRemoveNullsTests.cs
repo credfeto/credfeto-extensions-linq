@@ -1,10 +1,10 @@
 using BenchmarkDotNet.Loggers;
 using BenchmarkDotNet.Reports;
-using Credfeto.Extensions.Linq.Benchmarks.Tests.Bench;
+using Credfeto.Extensions.Linq.Benchmark.Tests.Bench;
 using FunFair.Test.Common;
 using Xunit;
 
-namespace Credfeto.Extensions.Linq.Benchmarks.Tests;
+namespace Credfeto.Extensions.Linq.Benchmark.Tests;
 
 public sealed class EnumerableRemoveNullsTests : LoggingTestBase
 {

@@ -48,9 +48,9 @@
   color: "96f7d2"
   description: "Changes in Credfeto.Extensions.Linq project"
 
-- name: "credfeto-extensions-linq-benchmarks-tests"
+- name: "credfeto-extensions-linq-benchmark-tests"
   color: "0e8a16"
-  description: "Changes in Credfeto.Extensions.Linq.Benchmarks.Tests project"
+  description: "Changes in Credfeto.Extensions.Linq.Benchmark.Tests project"
 
 - name: "credfeto-extensions-linq-tests"
   color: "0e8a16"
