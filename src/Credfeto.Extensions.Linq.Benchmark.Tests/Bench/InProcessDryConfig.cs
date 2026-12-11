@@ -2,7 +2,7 @@ using BenchmarkDotNet.Configs;
 using BenchmarkDotNet.Jobs;
 using BenchmarkDotNet.Toolchains.InProcess.Emit;
 
-namespace Credfeto.Extensions.Linq.Benchmarks.Tests.Bench;
+namespace Credfeto.Extensions.Linq.Benchmark.Tests.Bench;
 
 // In-process so BenchmarkDotNet does not validate the SDK for a target framework it does not yet recognise
 public sealed class InProcessDryConfig : ManualConfig

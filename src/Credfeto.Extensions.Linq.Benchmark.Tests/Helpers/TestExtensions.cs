@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace Credfeto.Extensions.Linq.Benchmarks.Tests.Helpers;
+namespace Credfeto.Extensions.Linq.Benchmark.Tests.Helpers;
 
 internal static class TestExtensions
 {
