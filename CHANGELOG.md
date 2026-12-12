@@ -13,10 +13,6 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Added
 ### Fixed
 ### Changed
-- Dependencies - Updated Meziantou.Analyzer to 3.0.354
-- Dependencies - Updated FunFair.Test.Source.Generator to 6.4.8.3147
-- Dependencies - Updated Credfeto.Enumeration to 1.2.174.2765
-- Dependencies - Updated FunFair.Test to 6.4.8.3147
 ### Deprecated
 ### Removed
 ### Deployment Changes
@@ -24,6 +20,13 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 <!--
 Releases that have at least been deployed to staging, BUT NOT necessarily released to live.  Changes should be moved from [Unreleased] into here as they are merged into the appropriate release branch
 -->
+
+## [1.0.181] - 2026-12-12
+### Changed
+- Dependencies - Updated Meziantou.Analyzer to 3.0.354
+- Dependencies - Updated FunFair.Test.Source.Generator to 6.4.8.3147
+- Dependencies - Updated Credfeto.Enumeration to 1.2.174.2765
+- Dependencies - Updated FunFair.Test to 6.4.8.3147
 
 ## [1.0.180] - 2026-12-12
 ### Changed
