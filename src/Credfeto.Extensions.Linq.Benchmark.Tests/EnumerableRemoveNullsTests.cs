@@ -1,3 +1,4 @@
+using System.Threading.Tasks;
 using BenchmarkDotNet.Loggers;
 using BenchmarkDotNet.Reports;
 using Credfeto.Extensions.Linq.Benchmark.Tests.Bench;
@@ -12,9 +13,11 @@ public sealed class EnumerableRemoveNullsTests : LoggingTestBase
         : base(output) { }
 
     [Fact]
-    public void Run_Benchmarks()
+    public async Task Run_BenchmarksAsync()
     {
-        (Summary _, AccumulationLogger logger) = Benchmark<EnumerableRemoveNullsBenchmark>();
+        (Summary _, AccumulationLogger logger) = await BenchmarkAsync<EnumerableRemoveNullsBenchmark>(
+            this.CancellationToken()
+        );
 
         this.Output.WriteLine(logger.GetLog());
     }
