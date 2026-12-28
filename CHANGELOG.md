@@ -14,7 +14,7 @@ Please ADD ALL Changes to the UNRELEASED SECTION and not a specific release
 ### Fixed
 ### Changed
 - Dependencies - Updated Roslynator.Analyzers to 5.1.1
-- Dependencies - Updated Meziantou.Analyzer to 3.0.364
+- Dependencies - Updated Meziantou.Analyzer to 3.0.365
 ### Deprecated
 ### Removed
 ### Deployment Changes
